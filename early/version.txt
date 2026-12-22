@@ -1,5 +1,5 @@
-1.16.0
-6086ec157936e6cd25a5b757caa27baf075a7966a17141162dfd46b14fb6a246
-876032
-A note for a program now stays for as long as you can see that program, on any screen, even while you use another one.
-0af494d0cf73d0dd1592a5ac87f44f5b86580789d15a871d756240ef91beefe7c0abcff57b0c64d7b0485555ebef735c54eec1e53301c215a8f3f29795072116
+1.17.0
+a054d152a4ade1716900cf778cfc95bbed6f81ee56c0794dbd9e642dddac7d42
+907776
+Tabs on stickies (the + or Ctrl+T), clearer folders in the book, easier-to-read text colours, and a Clear button next to Copy.
+1d096c49aa82b142ab01ef005333503629342f6bd39eea4970e9aae919aff73363827d342bc7580f0e903437cbed004d811518e09f231efcffb9e9502906a9cd
