@@ -1,4 +1,4 @@
-1.6.0
-b8874c9bd34be58a55822052e187e6f03a3169e8c1bbdb0e121c70a24acba24a
+1.6.1
+1d838ddfa74e118a91a4dd62c9726f8c248ba7502971bcb37ef6999e403d4d67
 449536
 The book: folders, and notes you take out and put back. Only show with now follows the program you're using.
