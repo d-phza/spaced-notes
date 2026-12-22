@@ -1,5 +1,5 @@
-1.24.0
-3080ee37d8c78248f384dff89407706e13be43105768ee07d9f6fc32bc5dedb0
-1345024
-Double-click a name in the book to change it. Drag pictures into a note. The list shows which app a note sticks to.
-f012478eb10a16756ee4fe0df9aa22deeeead637e8fb33a9cfe98f4c6ab0c009001b5c1856a613d405717c5063317ddb5960b18a91ddd3d7bfac6d6f5857af31
+1.25.0
+24163520702ac447c24a543766a7ed6db73b9643642d35c4d298d1098c6ca972
+1348096
+Fixes the app label in the book's list, which could be white on a light note. Programs have friendlier names.
+2c8ec86d35cfd270c5163ea4957adeddfd59078219c5790315275d4f53298abdf189574766789a7b8cb75ccd408b73c0bb02faf13ea18184284e7d241420aa64
