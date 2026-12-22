@@ -1,5 +1,5 @@
-1.36.1
-06f5faafbfff16c663ce324c7c383cc88ac85bf75bff1bc48a5c9f9ca0540edf
+1.36.2
+00769e8ef83905ad0b8c75c21af5136628ca7bc7ac7c87f5011334a936fced07
 1577984
-GIFs that can't be played stay as still pictures, and small fixes for Format Painter's Stop button.
-9840850c2d6508957bb9bb33abb175f7d481c0624e50fa2f6b7eb4bd1a2e1abadfbddc761827a1a1ccfd2c18cad43834980508ed38cda9f472c2466ebc9f8e9d
+Fixes text that was almost invisible in the welcome note on computers in dark mode.
+80ff2f9dc07c53f4f348484d6be60c225ef1838d9c3e56e373b3ad855004d17ab991f5661293afe28da83b185bc3a7ac67b5c7bc7d871315cbd68ac3fb46af72
