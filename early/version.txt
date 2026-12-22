@@ -1,4 +1,4 @@
-1.5.0
-d491f01d350f682fc5a123597bd753f501bbb60273a8a3fcdffdbadc3599fddf
-390144
-Name and group your notes, pick any paper colour, tighter lines, and hide the top bar.
+1.5.1
+f075de52dd17efa972eae70b0a7bef1e6b61803029e0fea9dab3e6334ff77ddd
+393728
+Check now shows its answer in a small window, and opening a newer Spaced replaces an older one.
