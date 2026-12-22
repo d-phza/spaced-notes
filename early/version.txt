@@ -1,5 +1,5 @@
-1.37.2
-87179eb23b1eb766ade4b83f70848afe6206af4706deeb420e8034802890115a
-1598976
-Headings always show their arrow, in the right place, and lines moved out from a heading line up properly.
-215f9dc3d7fc782be40dd3d83f0eb5cf953a07b1a924340b955edbf062fe430c3dad6828fc2af765a87871cc3c8e2b676a07611da4f07d172b193a47d131f172
+1.37.3
+c7837e091846286c05be4cdfcc0f65b40ac7aae98c4c43687f2a8ed0c8c10a6d
+1600000
+Ordinary text no longer changes along with a heading, and styles that got mixed up are repaired.
+d66b212f9804eabe554229839b6fcc2e3de768759383b88c40fed4a0f9b27277371073f3c4fc31341ffd2f311a45257610f514a51f1fbb7e0e32ae01b115347b
