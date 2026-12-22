@@ -1,5 +1,5 @@
-1.14.0
-8c451f0dca0b9fa03c1bf8e14ea70425357edbc2e263f2dd9fe25d7f59cb6f90
-867328
-Creamy typing sounds with four other keyboards and a volume slider. The Move out arrow only shows when you point left of a line
-f4ccfaf87fcd73483e234519154de8be3b25fb0df77847393e356b658cdf140cb1d1b3231d23fa004b2d73baf0dabfdbe6f452a8ae6e9062cc8f899dd5c9f9b1
+1.15.0
+cef0f0a53a8b3e7fd2ba0c651db7137c3f978f26fcb857be40a95ab3aec7203d
+873984
+Emojis: a button in the formatting bar opens Windows' own emoji panel, and they show in colour in your notes
+f8fc68f7483ca89ab395efaffdbadfc952df03fb710a43ad0a7bfdd7242a44ef6f8b5d64303637b7c88a09cfb7217b5b2b8ae32e8a68cdd9eda62f06ebecb76e
