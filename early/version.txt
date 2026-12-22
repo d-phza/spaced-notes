@@ -1,5 +1,5 @@
-1.18.0
-49ff12d0b6a3b1821ed44d5c26b70fa4955daf9cedce3f0e6bc112030dd4a7f3
+1.19.0
+01e9ec1c3086b5962c58ed3b5236042dc442fa86d54c3f37107974ba257f356d
 1276416
-Dragging in the book shows where things land and keeps your order. New: pick a font (Aa) and any text size on the bar.
-62f2d2212c16addff8f1642747c34ed1955201bbf20c90e8c08d595eb691423bb0b50b161762cc70a4a247aad52043ff0c48711e4e1a62f573595fa6748e6e9e
+Check for updates is right in the menu by the clock, and it lights up when a new version is ready.
+4fe04458db023ffd5afc93dfc2772cf1afea7d33496475740fdbea390dc6219ebaeb3bbdf850b2c6d1106ebb8255bdfa1050f9f556c6304c652b69664f9304cc
