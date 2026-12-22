@@ -1,5 +1,5 @@
-1.36.1
-06f5faafbfff16c663ce324c7c383cc88ac85bf75bff1bc48a5c9f9ca0540edf
+1.36.2
+00769e8ef83905ad0b8c75c21af5136628ca7bc7ac7c87f5011334a936fced07
 1577984
-New: a Stop button while Format Painter is kept on, and GIFs can move if you turn on Play GIFs in Settings.
-61a5f0b9be1b8afff87b574d6947b68ae443c2ef6c6f43e2dd25d06b757dc08c7de0368fd14ebf4e68307dcf6342882c9d3dc4a4e42154fba1c19157fd1db1ae
+Fixes text that was almost invisible in the welcome note on computers in dark mode.
+995ac814e7e334eff62212aaa4bfb9fc91722ad5c2f14f37e8b5f18f67a28fbb038bb8439e982153ae2811bcccee14124d042a45d6c22c74185fc113ded51b75
