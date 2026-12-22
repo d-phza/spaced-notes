@@ -1,5 +1,5 @@
-1.28.0
-c677214c88bbf6cc8eb867e0ca8cb4be950cedd4662f18e283f3f9dcb42fdbfd
-1378304
-Night theme, one Settings window, Undo after deleting, a panel under the pin, hiding scroll bars and more familiar names.
-fff5b2ffb61558559d708d99cc27f944c31aedd7e4a1095ea0494a058eca4a84353dc1feeb42362755a79c41448dd60dbd9a0ae8157ecdab4dc2b06dbdf0d236
+1.29.0
+dae59470073f3226ee33d1d6809a9373d77e00b3ddd83ccda802bb0cfa24eb1b
+1507840
+60 more note icons with every heart colour, sorted in groups, with a search box and your last ones on top.
+23a434a43fdbbf927696beba2521ae72366e3c9fbaa1e3d19e43ba7774da70c6b400c781d8aa87f6605260fbe43898486f3ab730be5a61bf89754f51213e666f
