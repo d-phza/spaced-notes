@@ -1,5 +1,5 @@
-1.23.0
-fd2a2bf1fbb97f7af2b87650e87d35beeeab166cab4c3c7faa33d2077d5457d8
-1335296
-New skin: Glass, in the cog's Skin menu. The book's list lets a soft blur of what's behind through.
-7be4fd729e58b4ad96feaa2518780b61f92375e8897610b9fe634d6e92253bdb27675bfb6d6e44f83970f1b0902c7da94082b14e9738d8985e95c1cc3218ddef
+1.24.0
+3080ee37d8c78248f384dff89407706e13be43105768ee07d9f6fc32bc5dedb0
+1345024
+Double-click a name in the book to change it. Drag pictures into a note. The list shows which app a note sticks to.
+f012478eb10a16756ee4fe0df9aa22deeeead637e8fb33a9cfe98f4c6ab0c009001b5c1856a613d405717c5063317ddb5960b18a91ddd3d7bfac6d6f5857af31
