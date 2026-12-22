@@ -1,5 +1,5 @@
-1.34.0
-71cbb55bd9cc35444cafbc5b9294e6d4fb7f623d44faac02ae8ce8afa7628953
-1565696
-New: Format Painter copies a text's look, Highlighter copies just the highlight, and you can duplicate a note.
-6116508a5701bfc47af7557b66d8783320d05bd4620433e3359bd28cab4c2dae2446d4841ef195ec55e364899dc6602a9f3f068bff4036d68e94ec4f8a76f76b
+1.35.0
+5ac24e6be8788ed04f42e65a3502461cd2dd7543ee30d0722142bc568077837a
+1574400
+New: GIFs in your notes can move. Turn on Play GIFs in Settings. It is off at first, to stay light.
+0fb393b264e95b9f40352a0372ed2fb6b89ed2e7ca4639538ba6c198652f87b4db09000f9ddd081909a58b0421f15ec97c834f822ff1c95530bee63708b8cabf
