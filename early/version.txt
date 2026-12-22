@@ -1,5 +1,5 @@
-1.7.0
-9efa2b0b836cc3325ea8061aa6cf267c8abb967284f3b0c15c89057834f8c04a
-482304
-Copy bar on selected text, a softer paper sound, moving lines with Alt+arrows, and notes that line up.
-d63697650422554b817e5cb43099c7b9f24e1b71b65049ebd6ba3a53ecb452c432ed83bb2c1db129006184918f8f8ebb9de89ebfc77ed022c07183274324f2b5
+1.8.0
+d6c9a856c53d9a7908c7d0dc7174fec8a24da663eced35faef238c0b0d1effe1
+511488
+Moonlight: a new look for the book and menus, with Clear desk and Paper as other skins. Choose one under … > Settings.
+b6a1c02322b8efe468ba62cec8007bf8ad1bfddb01373bca108bd1d5b78d7c74a89b044a24ca6794aa9984db6f2b84156a0e99016870355554ba8a15d3742df3
