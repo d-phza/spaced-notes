@@ -1,5 +1,5 @@
-1.12.0
-c09893921cdebd48810ac0cb91831761f9de8a9e7edad919f1a9dfc06a2004fb
-614400
-An icon for each note, a button when an update is waiting, a whiter search, the Sage skin, and a quicker padlock
-97d6b07dc56477302136aadd2a72be569a1d54729d987a031c655dbf4bd5d5b0cf2b9678ebb175f4e8c799f5c9bbf776d36c8275bdd27a1bd853bbc4fd3f22de
+1.13.0
+41092351da0845576b121556715fd6b0849364c4f1f612e397c1b0a294785cd0
+619520
+Move out: get a line out from under a heading with the small arrow beside it, and see what a heading covers
+e2cfa1e34562794ea4b406f5b882eda3d263705eea75aa83bd3eef82c72b9c4c21f797f5ebfc22be2d1eca4268e654077c9732868403f98f5c51cd860aa5556d
