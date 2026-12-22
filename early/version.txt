@@ -1,5 +1,5 @@
-1.19.0
-01e9ec1c3086b5962c58ed3b5236042dc442fa86d54c3f37107974ba257f356d
-1276416
-Check for updates is right in the menu by the clock, and it lights up when a new version is ready.
-4fe04458db023ffd5afc93dfc2772cf1afea7d33496475740fdbea390dc6219ebaeb3bbdf850b2c6d1106ebb8255bdfa1050f9f556c6304c652b69664f9304cc
+1.20.0
+b1f078af79f2cd7a3577076b7ac3cc68714f6fd53bc9b63ce60293af17d4909a
+1306624
+The book opens on Home: jot a thought, see recent notes, star your favourites, and get back any deleted note.
+f005aee220bd05fbddbead333ce97396d71bd76afdc77cb46279b8c2cbec9bf473d86c0750e7fee9cc8320481d73db8ed67e736a3a5e9cd2b1a0ecef6d157eec
