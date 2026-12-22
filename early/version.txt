@@ -1,5 +1,5 @@
-1.8.1
-ac96f62ca247314498cd0263e50bcb287bd141c2427527ac2948a385a2d1b6b2
-514048
-Click a note's name to change it. A book button beside the pin. Notes come back by themselves after an update.
-cf406b118f21c0069cd9c3cf2794374d6a6b8edb3571adc0b573c309caf1ccd7e6ed552d371bc6fba342f39a0589d97da3bd578ab1926a81e9f4344bb1092a6b
+1.9.0
+eaa6b036a174fb72d2b2ea472e22eff4deb3827c1faa51035c2c8826dae1becf
+538112
+Lilac look, settings cog in the book, mute all sounds, nicer search and small windows
+e672c8579d4a6578c03eaf58c69006b8b63acaf32acb69ec06189d8b1ff9b4f1badbc64042432c1977ac280988640aa58015a06a185bbc9f1d0f969ae16d3abf
