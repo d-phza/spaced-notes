@@ -1,5 +1,5 @@
-1.32.0
-cbb0396dc486a230ba2c7c959f2270ed05702c7347028d958e8b370094f8b409
-1552384
-Restoring a backup is stricter: damaged or tampered notes and settings are left out.
-ac1536c6c65a25e29d6103f90e29167468c951c59f3795abb6b841ca2522daf7d088f814e29577559e90dbb588a921681359166e1563afca9ab44a2a7a617a85
+1.33.0
+80392d5ca620a335b37b7ec4e71a47b89aec63f0e728c474b31106e181a562f8
+1553920
+Right-click empty space: New note and New folder in the book, and Insert inside a note, right where you clicked.
+01b76e310bcc25dbf1689f7788b1e4c571008c3b4175a7dce093c75c9a30a21cb025809890590e10c7abc2cd555659124dc28d49a44f5cbe02afe3379efa480e
