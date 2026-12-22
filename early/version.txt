@@ -1,5 +1,5 @@
-1.36.0
-7aa1c479c50b497d91d08e26d4be6428fc9c58da088f139a9d379a0ce2f7adc0
+1.36.1
+06f5faafbfff16c663ce324c7c383cc88ac85bf75bff1bc48a5c9f9ca0540edf
 1577984
-A Stop button shows while Format Painter or Highlighter is kept on. Very long GIFs stay still.
-85bd984bd5ea988c7b0064014bd1364da641212dc00aa78fa35621450a0af48f9bc522ccfc4362fc4725e800956356b69a933fd5212b6c05454cd954aaad5f4b
+GIFs that can't be played stay as still pictures, and small fixes for Format Painter's Stop button.
+9840850c2d6508957bb9bb33abb175f7d481c0624e50fa2f6b7eb4bd1a2e1abadfbddc761827a1a1ccfd2c18cad43834980508ed38cda9f472c2466ebc9f8e9d
