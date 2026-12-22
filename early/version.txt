@@ -1,4 +1,4 @@
-1.4.1
-3ab9d2ccd911a0e305a0017a919c8f3992219cfdeb7e01b53922c7c8a5a14786
-319488
-Dividers, search, see-through notes and notes that go with a program.
+1.4.2
+f0436e65e963e8422f3a7c2fae8b23560588f518c740a0840f53490959fd5b9b
+349184
+A new icon: your note has landed on the moon.
