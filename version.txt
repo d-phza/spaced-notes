@@ -1,5 +1,5 @@
-1.36.2
-00769e8ef83905ad0b8c75c21af5136628ca7bc7ac7c87f5011334a936fced07
-1577984
-Fixes text that was almost invisible in the welcome note on computers in dark mode.
-995ac814e7e334eff62212aaa4bfb9fc91722ad5c2f14f37e8b5f18f67a28fbb038bb8439e982153ae2811bcccee14124d042a45d6c22c74185fc113ded51b75
+1.37.2
+87179eb23b1eb766ade4b83f70848afe6206af4706deeb420e8034802890115a
+1598976
+Roll up a sticky, find and replace, clear ticked items. Heading styles only change the lines you picked.
+6000556222795d1df5958b6dafde390e759c0bd684304bf3e79285d50196215acae32f3a8115f50e87af92ccd8f2cc07e1ccdd6d969eec31663f2c8d21ec1f82
