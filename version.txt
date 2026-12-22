@@ -1,5 +1,5 @@
-1.31.0
-f5c6375853a0c4bca7f658d386afc9bcd0e7f70ae943516d31ae15f199ed42bb
-1551360
-The first version for everyone: sticky notes, folders, pictures, themes and backups.
-e4ac8c046db1f81ce0622f9b522ac489616181c44745526ddc2ff83b5d45fa19aeddcf35968ae96e6ce7077c3e0166ef340ce2e7f2b85448e814f64c3a22b5ab
+1.33.0
+80392d5ca620a335b37b7ec4e71a47b89aec63f0e728c474b31106e181a562f8
+1553920
+Right-click empty space to add a note or folder, or to insert things right where you click in a note.
+e3d44b1ee8106786c38c056d14f29f2b2e133159dafb524b0be3c04330381240e89d27cbdac53d05902d3fb45ce076f55eac04a5a68834abe8c0c6485a7f93b7
