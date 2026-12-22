@@ -1,5 +1,5 @@
-1.37.0
-1ca9cb489502f6fc1c38a7389aec8d874817f4478d3566d9980fd292fc502b30
-1596928
-Roll up a sticky, find and replace, clear ticked items, and Heading styles only change the lines you picked.
-073255ecf0e705c4e96415d13a5dfcfdc9af3205e662f4f3f43c7fd61af412ed56b337815d1ccb01d3e1b0119d7aa756c281d9d926f9be44970c45a360f4541a
+1.37.1
+669035890c435cf8b9ce51858d22ff839cfc7a5bee03855f7b44018c832341cb
+1597952
+The Move out arrow beside a line works everywhere you click it, and the line moves clearly away from the heading.
+251524a1091c5ef4cdd64cc0d988d2aacc92814de785849cb45f8d29eab1c768fe8d3629370bf8c8bae6f47818a403fe54631e0b822d320e65c8c148e9e48733
