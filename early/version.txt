@@ -1,5 +1,5 @@
-1.9.0
-eaa6b036a174fb72d2b2ea472e22eff4deb3827c1faa51035c2c8826dae1becf
-538112
-Lilac look, settings cog in the book, mute all sounds, nicer search and small windows
-e672c8579d4a6578c03eaf58c69006b8b63acaf32acb69ec06189d8b1ff9b4f1badbc64042432c1977ac280988640aa58015a06a185bbc9f1d0f969ae16d3abf
+1.10.0
+138be1cba4428cd74b89d7046529764a0e8ba590416945e664a954bfef970667
+545280
+Lock a note so clicks go through to your game. Rest the mouse on its padlock to unlock
+7e57ef47b4821281500d4febb654b5dc9a03c23e981cc1a613667f228f3dc9ae3cac0f8f44dca064d8aaff7614d33c29e4e5c3803b817361b576bb5d9f694f18
