@@ -1,5 +1,5 @@
-1.22.0
-347a103ce93e03aa176980c5f6da51a1cc3a631bf9e9fea89eff7cd7bc776947
-1333248
-Pictures in notes: paste a screenshot, or Insert > Picture. Click one to resize, copy or remove it.
-6d7bc6bf8b151373b305dd89d2d0467ca76da6eac0079cf28cba38eb20d50ff908fe70d3c623437d79f820662b7a7f0445f8f02d43c5d755682e96b7a384550a
+1.23.0
+fd2a2bf1fbb97f7af2b87650e87d35beeeab166cab4c3c7faa33d2077d5457d8
+1335296
+New skin: Glass, in the cog's Skin menu. The book's list lets a soft blur of what's behind through.
+7be4fd729e58b4ad96feaa2518780b61f92375e8897610b9fe634d6e92253bdb27675bfb6d6e44f83970f1b0902c7da94082b14e9738d8985e95c1cc3218ddef
