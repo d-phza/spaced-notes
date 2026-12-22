@@ -1,5 +1,5 @@
-1.8.0
-d6c9a856c53d9a7908c7d0dc7174fec8a24da663eced35faef238c0b0d1effe1
-511488
-Moonlight: a new look for the book and menus, with Clear desk and Paper as other skins. Choose one under … > Settings.
-b6a1c02322b8efe468ba62cec8007bf8ad1bfddb01373bca108bd1d5b78d7c74a89b044a24ca6794aa9984db6f2b84156a0e99016870355554ba8a15d3742df3
+1.8.1
+ac96f62ca247314498cd0263e50bcb287bd141c2427527ac2948a385a2d1b6b2
+514048
+Click a note's name to change it. A book button beside the pin. Notes come back by themselves after an update.
+cf406b118f21c0069cd9c3cf2794374d6a6b8edb3571adc0b573c309caf1ccd7e6ed552d371bc6fba342f39a0589d97da3bd578ab1926a81e9f4344bb1092a6b
