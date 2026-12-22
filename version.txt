@@ -1,5 +1,5 @@
-1.33.0
-80392d5ca620a335b37b7ec4e71a47b89aec63f0e728c474b31106e181a562f8
-1553920
-Right-click empty space to add a note or folder, or to insert things right where you click in a note.
-e3d44b1ee8106786c38c056d14f29f2b2e133159dafb524b0be3c04330381240e89d27cbdac53d05902d3fb45ce076f55eac04a5a68834abe8c0c6485a7f93b7
+1.34.0
+71cbb55bd9cc35444cafbc5b9294e6d4fb7f623d44faac02ae8ce8afa7628953
+1565696
+New: Format Painter copies a text's look, Highlighter copies just the highlight, and you can duplicate a note.
+10d7c19adb07f900d738e477e4a2c8cd3808c66fcf5d71ca88aafa63fb6d32fbeb24075ebb3e511355557001bf027f730de1ea1c49a391dc17fc719058305501
