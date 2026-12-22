@@ -1,5 +1,5 @@
-1.21.0
-695c4d8e1de54d15cce2de1d2d83e9d20b5baf2b04eecd8ba3fb73ef57efefd1
-1311232
-The book has an Insert button, and a list of headings beside wide notes: click one to jump there.
-44f819766bb0ce9c2d8f72e80f63e072a8fa2e5df4cdf3a96bdf91a3282e7132ebe555b264303d166d84d6b08b0f243f5620bae2c4adb047cf884983b92a63b9
+1.22.0
+347a103ce93e03aa176980c5f6da51a1cc3a631bf9e9fea89eff7cd7bc776947
+1333248
+Pictures in notes: paste a screenshot, or Insert > Picture. Click one to resize, copy or remove it.
+6d7bc6bf8b151373b305dd89d2d0467ca76da6eac0079cf28cba38eb20d50ff908fe70d3c623437d79f820662b7a7f0445f8f02d43c5d755682e96b7a384550a
