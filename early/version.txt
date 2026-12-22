@@ -1,5 +1,5 @@
-1.20.0
-b1f078af79f2cd7a3577076b7ac3cc68714f6fd53bc9b63ce60293af17d4909a
-1306624
-The book opens on Home: jot a thought, see recent notes, star your favourites, and get back any deleted note.
-f005aee220bd05fbddbead333ce97396d71bd76afdc77cb46279b8c2cbec9bf473d86c0750e7fee9cc8320481d73db8ed67e736a3a5e9cd2b1a0ecef6d157eec
+1.21.0
+695c4d8e1de54d15cce2de1d2d83e9d20b5baf2b04eecd8ba3fb73ef57efefd1
+1311232
+The book has an Insert button, and a list of headings beside wide notes: click one to jump there.
+44f819766bb0ce9c2d8f72e80f63e072a8fa2e5df4cdf3a96bdf91a3282e7132ebe555b264303d166d84d6b08b0f243f5620bae2c4adb047cf884983b92a63b9
