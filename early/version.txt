@@ -1,4 +1,4 @@
-1.5.1
-f075de52dd17efa972eae70b0a7bef1e6b61803029e0fea9dab3e6334ff77ddd
-393728
-Check now shows its answer in a small window, and opening a newer Spaced replaces an older one.
+1.6.0
+b8874c9bd34be58a55822052e187e6f03a3169e8c1bbdb0e121c70a24acba24a
+449536
+The book: folders, and notes you take out and put back. Only show with now follows the program you're using.
