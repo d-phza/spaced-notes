@@ -1,5 +1,5 @@
-1.13.0
-41092351da0845576b121556715fd6b0849364c4f1f612e397c1b0a294785cd0
-619520
-Move out: get a line out from under a heading with the small arrow beside it, and see what a heading covers
-e2cfa1e34562794ea4b406f5b882eda3d263705eea75aa83bd3eef82c72b9c4c21f797f5ebfc22be2d1eca4268e654077c9732868403f98f5c51cd860aa5556d
+1.14.0
+8c451f0dca0b9fa03c1bf8e14ea70425357edbc2e263f2dd9fe25d7f59cb6f90
+867328
+Creamy typing sounds with four other keyboards and a volume slider. The Move out arrow only shows when you point left of a line
+f4ccfaf87fcd73483e234519154de8be3b25fb0df77847393e356b658cdf140cb1d1b3231d23fa004b2d73baf0dabfdbe6f452a8ae6e9062cc8f899dd5c9f9b1
