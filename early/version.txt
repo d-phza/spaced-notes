@@ -1,5 +1,5 @@
-1.25.0
-24163520702ac447c24a543766a7ed6db73b9643642d35c4d298d1098c6ca972
-1348096
-Fixes the app label in the book's list, which could be white on a light note. Programs have friendlier names.
-2c8ec86d35cfd270c5163ea4957adeddfd59078219c5790315275d4f53298abdf189574766789a7b8cb75ccd408b73c0bb02faf13ea18184284e7d241420aa64
+1.26.0
+c16bea4a9eceb4848a0b02a2bd0cdd35723fb7286acec814517a3483ebbea83d
+1350656
+Clear takes highlights off checkboxes too, and colouring a list no longer colours its boxes.
+66f9694fa38ca8fc9f8331eeef398e45811441dbbb252d861b96e2ad91582e4ac45a860cd4b56bd35455779ae52f507bb97ab1a620f6d3ee5eab77c298a30961
