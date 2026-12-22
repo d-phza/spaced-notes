@@ -1,5 +1,5 @@
-1.17.0
-a054d152a4ade1716900cf778cfc95bbed6f81ee56c0794dbd9e642dddac7d42
-907776
-Tabs on stickies (the + or Ctrl+T), clearer folders in the book, easier-to-read text colours, and a Clear button next to Copy.
-1d096c49aa82b142ab01ef005333503629342f6bd39eea4970e9aae919aff73363827d342bc7580f0e903437cbed004d811518e09f231efcffb9e9502906a9cd
+1.18.0
+49ff12d0b6a3b1821ed44d5c26b70fa4955daf9cedce3f0e6bc112030dd4a7f3
+1276416
+Dragging in the book shows where things land and keeps your order. New: pick a font (Aa) and any text size on the bar.
+62f2d2212c16addff8f1642747c34ed1955201bbf20c90e8c08d595eb691423bb0b50b161762cc70a4a247aad52043ff0c48711e4e1a62f573595fa6748e6e9e
