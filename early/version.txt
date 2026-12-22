@@ -1,5 +1,5 @@
-1.37.1
-669035890c435cf8b9ce51858d22ff839cfc7a5bee03855f7b44018c832341cb
-1597952
-The Move out arrow beside a line works everywhere you click it, and the line moves clearly away from the heading.
-251524a1091c5ef4cdd64cc0d988d2aacc92814de785849cb45f8d29eab1c768fe8d3629370bf8c8bae6f47818a403fe54631e0b822d320e65c8c148e9e48733
+1.37.2
+87179eb23b1eb766ade4b83f70848afe6206af4706deeb420e8034802890115a
+1598976
+Headings always show their arrow, in the right place, and lines moved out from a heading line up properly.
+215f9dc3d7fc782be40dd3d83f0eb5cf953a07b1a924340b955edbf062fe430c3dad6828fc2af765a87871cc3c8e2b676a07611da4f07d172b193a47d131f172
