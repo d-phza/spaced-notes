@@ -1,5 +1,5 @@
-1.26.0
-c16bea4a9eceb4848a0b02a2bd0cdd35723fb7286acec814517a3483ebbea83d
-1350656
-Clear takes highlights off checkboxes too, and colouring a list no longer colours its boxes.
-66f9694fa38ca8fc9f8331eeef398e45811441dbbb252d861b96e2ad91582e4ac45a860cd4b56bd35455779ae52f507bb97ab1a620f6d3ee5eab77c298a30961
+1.27.0
+04a98e657e86d25fccd28f9425b0970308b0abf33496eedda9c134517a3bda91
+1353216
+The book now shows which notes share a sticky. Point at one to see the others.
+2c60826e961c555bd3734a9648cf325c0ad04d5f84b5c586aa1a800a46652a7a5745ad31a3bfb52d95cce255674c39bab4e66fa6ef8f6519891fd27789cb151f
