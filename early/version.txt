@@ -1,5 +1,5 @@
-1.43.1
-f682d95fc889032b5cc30a2d9943334646674fdfc03742885ea5b765414ef77d
-1763840
-Fixes the pale blue edges that could stay round the book in the Retro themes.
-39ba6550b194542ed8f39eab3d9a1e5a1ae1d0fce389c9aea4b3cdd2e8e751f8b9ffa54e9a2b2aaf87d037a8e93d7b1fff52499d3286e28d422688172bf70584
+1.44.0
+e73226fe2b39a32fb1c3736ecf937af388dcb452fda217faede6bc70aa30acc9
+1765888
+Fixes: Ctrl+Z after pasting and font changes, and words typed in Home's jot box are kept when the book closes.
+a114b6faacac41cf21859faf827e77ab354f8882e454e3292b099e771411be40aeb8ae7b6daf367eaa6ce6fdd92dfe80de8a8ae51b817f8176141f914c81a236
