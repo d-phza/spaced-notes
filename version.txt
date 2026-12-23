@@ -1,5 +1,5 @@
-1.40.1
-8940086951cc67199b1baf3b430279372a4a0c4f4bf50a77b12e3665f1fcd3fe
-1632768
-Fixed: a sticky's new colour now shows in the book right away. The book's button now says Open as sticky.
-db6b4ce5b7bdaf2eb0422b21749c80bd07bfcaf516f458b24f63c97005c8bb918534fa1531343760cf136892909f35b0152b138b313392c918ce5ef619f8f817
+1.43.1
+f682d95fc889032b5cc30a2d9943334646674fdfc03742885ea5b765414ef77d
+1763840
+New: two Retro themes, links between notes, small drawings, a / menu to add things, and an Old computer typing sound.
+f11373dc9bf39abcece7cd6bd5f1c4aae306b162d15d5716832fea9f56a3c9519ad9fb01c2cf0b1428cdef3abc795b46d2125ef899e01f69158de17f63b8e4fc
