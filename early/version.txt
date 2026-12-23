@@ -1,5 +1,5 @@
-1.37.4
-d8ff962a8d78cb7ca743c39461c0c2595b7afe7484e266b5f714984898ceec0a
-1600000
-Ordinary text no longer changes along with a heading, and styles that got mixed up are repaired.
-8f930b338a559c12d423e2b76b6c80aec4d61fef5082d11fcc33759452262bb1c7d549deed4f0bd7e24ebfc56ad7c6bb4554bd29a7bb045177401c686f58a2d0
+1.38.0
+01f80aaea65fcb36b83f3a7db012f4233eece5a7b9d32f9aa2d7846bf0eb99c9
+1619456
+Older versions: get back text you changed or deleted. It's in the ... menu of a note, which is tidier now too.
+534c36fb431bdd8c97f19879a15447b088b835ebfd2cd0343e1e639581388eb5419698a7c7893e2a04c7cc3a82b6e7a33483485ddd246be8e408624251756fbf
