@@ -1,5 +1,5 @@
-1.37.2
-87179eb23b1eb766ade4b83f70848afe6206af4706deeb420e8034802890115a
-1598976
-Roll up a sticky, find and replace, clear ticked items. Heading styles only change the lines you picked.
-6000556222795d1df5958b6dafde390e759c0bd684304bf3e79285d50196215acae32f3a8115f50e87af92ccd8f2cc07e1ccdd6d969eec31663f2c8d21ec1f82
+1.37.4
+d8ff962a8d78cb7ca743c39461c0c2595b7afe7484e266b5f714984898ceec0a
+1600000
+Ordinary text no longer changes along with a heading, and styles that got mixed up are repaired.
+9f856ecddf0318f075c1d896726271f173f3e65b5737031c048cfd1155b2e77fa2a3e94df25e556869b8f9523196ba50d3f46ec588e42edabf17bc16d44d2671
