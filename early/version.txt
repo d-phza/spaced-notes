@@ -1,5 +1,5 @@
-1.40.0
-5e2ff50b36751e41b4a82e61a035a3d78226a49f88839771d9da487f55adfec3
+1.40.1
+8940086951cc67199b1baf3b430279372a4a0c4f4bf50a77b12e3665f1fcd3fe
 1632768
-The book's button now says Open as sticky, with a pop-out picture, so it's easier to find.
-6a58bafbe8e0d9d1ae9e8f46312b4269bf16600d9cbef26ab0585a6f375cffb1e6d46c6a02b460a3ad288f8dbc847ed66531d91d218c4712e66d5df5b1756e86
+Sticky colours show in the book right away, and the book's button now says Open as sticky.
+2552ede37be6dee52e3fe5e580d3a4ee9f88d803c905976aca1f7aa998964ee48d967fc0baa631116bc3cca4ec0378265b3c3bb4db26df3fd153936dea74e9ed
