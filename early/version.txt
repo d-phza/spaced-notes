@@ -1,5 +1,5 @@
-1.41.1
-658e05db2c5c16e44e5de2d5836f500b039d4806ae15796a0a24e82639c94296
-1711616
-New typing sound: Old computer, a real keyboard from the 80s. It takes the place of Typewriter, and there's no ding.
-dae3d9696aef00b10eff86dd1fbd711e565b5d8d5ff7d727f075054af04626053308d1b15cd961aff34b44f20994da4dcb85479b6851894443d044e537c65982
+1.42.0
+805d3e6576085676eda538ae5fab8fa08c96b90939d7e8cf5e3fe1095a420b81
+1751552
+New theme: Retro, like an old computer. Pick it in Settings, under Theme.
+65c7d8c087e14a83855efbe2cd29aa46615b2a94649a7daa788b87e16db842a80e93889c9c693574a6edd4059eed6061044c34e104991e5a3b3a5d00b2de35cb
