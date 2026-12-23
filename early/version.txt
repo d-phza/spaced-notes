@@ -1,5 +1,5 @@
-1.43.0
-a9b86372e3ef0b08d40912ccd96acff3b58ba70ce4a948cb9537be3c45775137
+1.43.1
+f682d95fc889032b5cc30a2d9943334646674fdfc03742885ea5b765414ef77d
 1763840
-New theme: Retro dark. In the other themes, the book's toolbar now stands out on every note colour.
-2439ad9ab2f1204071186ac846e27b36ac6e2c75460e1c347d2f17db27b94ba8a4b2bb3b1824bcab68f8628b378729bc4b999a920e224f4249621c547e2f6727
+Fixes the pale blue edges that could stay round the book in the Retro themes.
+39ba6550b194542ed8f39eab3d9a1e5a1ae1d0fce389c9aea4b3cdd2e8e751f8b9ffa54e9a2b2aaf87d037a8e93d7b1fff52499d3286e28d422688172bf70584
