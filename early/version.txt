@@ -1,5 +1,5 @@
-1.39.0
-d18df83902dd111c6950a3768ac654b476cee464eb67c6b031b6a714df18b6bf
+1.39.1
+d9d84e089bddd4aeb39e0d66518e18d874ed4390c90fd41aa8b8c754a8baa16b
 1632256
-Remind me: a note pops up at a time you pick (in the … menu). And a message once if your notes have no backup yet.
-9b67b8bb62c2b3885d9e75859956f76747efd663ee991435d851649a77536e353ca7c64463ad7f81b14d5d01f0161d4d58b72691f95f713629b2ca879a4efc22
+Fixed: changing a sticky's colour now shows in the book right away.
+22b02133378644d0bc83bd901ba63241e36086dcbd564bb45bb33e25f45a507301728cc2d534b7a45d28708d90b2a7cb4d504686b43b10ed9d86ca11d3a00094
