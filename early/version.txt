@@ -1,5 +1,5 @@
-1.39.1
-d9d84e089bddd4aeb39e0d66518e18d874ed4390c90fd41aa8b8c754a8baa16b
-1632256
-Fixed: changing a sticky's colour now shows in the book right away.
-22b02133378644d0bc83bd901ba63241e36086dcbd564bb45bb33e25f45a507301728cc2d534b7a45d28708d90b2a7cb4d504686b43b10ed9d86ca11d3a00094
+1.40.0
+5e2ff50b36751e41b4a82e61a035a3d78226a49f88839771d9da487f55adfec3
+1632768
+The book's button now says Open as sticky, with a pop-out picture, so it's easier to find.
+6a58bafbe8e0d9d1ae9e8f46312b4269bf16600d9cbef26ab0585a6f375cffb1e6d46c6a02b460a3ad288f8dbc847ed66531d91d218c4712e66d5df5b1756e86
