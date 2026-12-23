@@ -1,5 +1,5 @@
-1.42.1
-83856672d92272ade1013ccd880b8c77048263fffa28c91a85d62a9604c00b13
-1752064
-Renaming a note no longer changes links to other notes with a similar name.
-fcc582c3794bb57a9d75b1f9db76b29c7459914fa73c4bc0af4ae4cd5e475ae33ab99f09176b1d159465169b9184e57b27d30bcb76a25fbda42ad1833f1f8e6d
+1.43.0
+a9b86372e3ef0b08d40912ccd96acff3b58ba70ce4a948cb9537be3c45775137
+1763840
+New theme: Retro dark. In the other themes, the book's toolbar now stands out on every note colour.
+2439ad9ab2f1204071186ac846e27b36ac6e2c75460e1c347d2f17db27b94ba8a4b2bb3b1824bcab68f8628b378729bc4b999a920e224f4249621c547e2f6727
