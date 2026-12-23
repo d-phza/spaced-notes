@@ -1,5 +1,5 @@
-1.37.4
-d8ff962a8d78cb7ca743c39461c0c2595b7afe7484e266b5f714984898ceec0a
-1600000
-Ordinary text no longer changes along with a heading, and styles that got mixed up are repaired.
-9f856ecddf0318f075c1d896726271f173f3e65b5737031c048cfd1155b2e77fa2a3e94df25e556869b8f9523196ba50d3f46ec588e42edabf17bc16d44d2671
+1.39.0
+d18df83902dd111c6950a3768ac654b476cee464eb67c6b031b6a714df18b6bf
+1632256
+Older versions of a note, reminders (Remind me in the … menu), a tidier … menu, and a one-time backup tip.
+affbc0de79dd0ef6ed1a9dd591955539a2d7abe6bad5e2b9c6dafa7dfa836435619d4682c6ec5d8bf1fe88a16163293d752c3eeb8276a892749f892bde23c363
