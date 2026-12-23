@@ -1,5 +1,5 @@
-1.38.2
-b60021a6186c516011ade0842e465ff1805061cb163d9c2c46f7d49c985f1efe
-1619968
-Older versions: get back text you changed or deleted, in the ... menu of a note. Bringing one back is safer now.
-f680b35ef5ed0877ee91685a811323f44cf59d93f523c6498cd3842b975e7ed0868cf2828575f74282d75344b3a3e01c7f382984bd55ada4a490e09a1b860a4d
+1.39.0
+d18df83902dd111c6950a3768ac654b476cee464eb67c6b031b6a714df18b6bf
+1632256
+Remind me: a note pops up at a time you pick (in the … menu). And a message once if your notes have no backup yet.
+9b67b8bb62c2b3885d9e75859956f76747efd663ee991435d851649a77536e353ca7c64463ad7f81b14d5d01f0161d4d58b72691f95f713629b2ca879a4efc22
