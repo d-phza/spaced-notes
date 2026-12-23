@@ -1,5 +1,5 @@
-1.41.0
-83d01e17273d98056b7c723151c362eaf43c966a11cfe35f7fc1b0e0dc0716f8
-1732608
-Type / to add things, link to other notes, a small drawing window, and a typewriter with a ding in Typing sounds.
-94e3d658344244fddc558499f919f271ea0664412854068a1c88caae9bf2e63af4fe28fe7919b3c44b0b37491e812f16810559db660cb3afbfa34f1bc78ad275
+1.41.1
+658e05db2c5c16e44e5de2d5836f500b039d4806ae15796a0a24e82639c94296
+1711616
+New typing sound: Old computer, a real keyboard from the 80s. It takes the place of Typewriter, and there's no ding.
+dae3d9696aef00b10eff86dd1fbd711e565b5d8d5ff7d727f075054af04626053308d1b15cd961aff34b44f20994da4dcb85479b6851894443d044e537c65982
