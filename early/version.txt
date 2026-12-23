@@ -1,5 +1,5 @@
-1.38.1
-3fb24153eea86c7d3646b8c7f75f5465f06dc5c1965f793aed5c97e023ba79b1
-1619456
-Older versions: get back text you changed or deleted, in the ... menu of a note. Clearer name for taking a note off an app.
-0265ee5a832f127076925cdb4fca309f453469145964e04e1c946abb7a0e5acfc00d6a98e1a7033ef01c62920eb58253f620d39cd5d0be81f4eed04dd7f4a414
+1.38.2
+b60021a6186c516011ade0842e465ff1805061cb163d9c2c46f7d49c985f1efe
+1619968
+Older versions: get back text you changed or deleted, in the ... menu of a note. Bringing one back is safer now.
+f680b35ef5ed0877ee91685a811323f44cf59d93f523c6498cd3842b975e7ed0868cf2828575f74282d75344b3a3e01c7f382984bd55ada4a490e09a1b860a4d
